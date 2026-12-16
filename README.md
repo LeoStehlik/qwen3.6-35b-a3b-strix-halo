@@ -139,7 +139,7 @@ in clients; no 8,192-token output cap is introduced.
 
 ## Relationship to the Qwen3.8 repository
 
-The earlier [Qwen3.8-27B + DFlash2 deployment](https://github.com/LeoStehlik/qwen3.8-27b-strix-halo-dflash2)
+The earlier [Qwen3.8-27B + DFlash2 deployment](https://github.com/LeoStehlik/qwen-strix-halo/tree/main/by-model/qwen3.8-27b/)
 is the next deployment/optimization target after the real-use setback. This
 repository retains the Qwen3.6-specific source patches, MTP work and prefill
 evidence. Do not transfer MoE kernel policies or measured bottleneck shares to

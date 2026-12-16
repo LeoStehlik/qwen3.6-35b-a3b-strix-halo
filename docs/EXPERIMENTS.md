@@ -14,7 +14,7 @@ Repeated-prefix restoration reduced the roughly 28.8K prompt's prefill from
 36.65 seconds to 2.13–2.17 seconds with 27,731 tokens reused.
 
 These are **historical 28.8K results**, not the later 64K baseline. Their original
-record is in the [Qwen3.8 companion repository](https://github.com/LeoStehlik/qwen3.8-27b-strix-halo-dflash2/blob/main/docs/QWEN36-ROCMFP4-MTP.md).
+record is in the [Qwen3.8 companion repository](https://github.com/LeoStehlik/qwen-strix-halo/blob/main/docs/QWEN36-ROCMFP4-MTP.md).
 
 ## 2. Establish the long-context prefill configuration
 

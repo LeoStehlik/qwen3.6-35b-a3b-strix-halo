@@ -308,7 +308,7 @@ explicitly calls for it. Never launch both listeners on the same port.
 2. The restored dense build has now been profiled: quantized dense matrix work
    accounts for 62.65% of GPU prefill, attention 20.20%, and draft prefill 0.50%.
    Start with the measured Q5_K/IQ4_XS matrix shapes; existing attention/fusion
-   paths are already present. [Dense investigation and next experiments](https://github.com/LeoStehlik/qwen3.8-27b-strix-halo-dflash2/blob/investigate/dense-prefill-20261105/docs/PREFILL-RETURN-2026-11-05.md).
+   paths are already present. [Dense investigation and next experiments](https://github.com/LeoStehlik/qwen-strix-halo/blob/main/docs/PREFILL-RETURN-2026-11-05.md).
    Its historical cold 64K baseline is 367.33 tok/s at 2048/2048, one trial.
 3. Evaluate raw prefill and exact stable-prefix reuse independently. Use cold and
    warm time to useful action, correct tool arguments and recovery as acceptance
